@@ -93,7 +93,7 @@ export const contractDetailCopy = (lang: string) => {
 };
 
 export const formatContractMoney = (value: number, lang: string) =>
-  new Intl.NumberFormat(lang === "ar" ? "ar-SA" : "en-SA", {
+  new Intl.NumberFormat(lang === "ar" ? "ar-SA-u-nu-latn" : "en-SA", {
     minimumFractionDigits: 0,
     maximumFractionDigits: 2,
   }).format(value);

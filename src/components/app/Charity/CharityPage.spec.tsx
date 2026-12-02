@@ -48,7 +48,7 @@ describe("CharityPage (S4-34 Wesal Al-Khair list)", () => {
 
   it.each([
     ["en", en, "Plumbing", "Completed", "6.00 SAR"],
-    ["ar", ar, "السباكة", "مكتمل", "٦٫٠٠ ر.س"],
+    ["ar", ar, "السباكة", "مكتمل", "6.00 ر.س"],
   ] as const)(
     "shows totals and charity contracts in %s",
     async (lang, dict, category, status, amount) => {

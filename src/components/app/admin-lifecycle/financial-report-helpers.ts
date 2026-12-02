@@ -244,8 +244,9 @@ export const financialReportCopy = (lang: string) => {
   };
 };
 
+// 1amdj41mquv: Latin digits in Arabic too, like dates and counts.
 export const formatReportMoney = (value: number, lang: string) =>
-  new Intl.NumberFormat(lang === "ar" ? "ar-SA" : "en-SA", {
+  new Intl.NumberFormat(lang === "ar" ? "ar-SA-u-nu-latn" : "en-SA", {
     minimumFractionDigits: 0,
     maximumFractionDigits: 2,
   }).format(value);

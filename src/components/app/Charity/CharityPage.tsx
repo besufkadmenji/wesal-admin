@@ -41,7 +41,7 @@ const COLUMN_KEYS = [
 ] as const;
 
 const money = (value: number, lang: string) =>
-  `${value.toLocaleString(lang === "ar" ? "ar-SA" : "en-SA", {
+  `${value.toLocaleString(lang === "ar" ? "ar-SA-u-nu-latn" : "en-SA", {
     minimumFractionDigits: 2,
     maximumFractionDigits: 2,
   })} ${lang === "ar" ? "ر.س" : "SAR"}`;
